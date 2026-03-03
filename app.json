@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "test_app",
+    "name": "Boi scanner",
     "slug": "test_app",
-    "version": "1.0.0",
+    "version": "1.0.4",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "testapp",
@@ -19,7 +19,10 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.patompong.uvct.test_app",
+      "versionCode": 5,
+      "usesCleartextTraffic": true
     },
     "web": {
       "output": "static",
@@ -38,11 +41,26 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "8fa3b137-d51a-4c1b-9d56-1ad4c659e565"
+      },
+      "apiUrl": "https://jsonplaceholder.typicode.com/posts"
     }
   }
 }
